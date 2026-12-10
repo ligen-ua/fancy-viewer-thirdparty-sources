@@ -4,6 +4,7 @@ Each Fancy Viewer version ships the LGPL/MPL libraries of one sources release. F
 
 | Fancy Viewer | Sources release | Manifest | Recorded |
 |---|---|---|---|
+| 1.9.0.67 | [sources-2](https://github.com/ligen-ua/fancy-viewer-thirdparty-sources/releases/tag/sources-2) | [sources-2.md](sources/sources-2.md) | 2026-12-10 |
 | 1.9.0.66 | [sources-2](https://github.com/ligen-ua/fancy-viewer-thirdparty-sources/releases/tag/sources-2) | [sources-2.md](sources/sources-2.md) | 2026-12-10 |
 | 1.9.0.65 | [sources-1](https://github.com/ligen-ua/fancy-viewer-thirdparty-sources/releases/tag/sources-1) | [sources-1.md](sources/sources-1.md) | 2026-12-08 |
 | 1.9.0.61 | [sources-1](https://github.com/ligen-ua/fancy-viewer-thirdparty-sources/releases/tag/sources-1) | [sources-1.md](sources/sources-1.md) | 2026-12-04 |
