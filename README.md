@@ -26,6 +26,15 @@ Applied before building, in [`patches/`](patches/):
 - `fancy-viewer-cairo.patch` (in cairo): uses Windows TLS functions instead of C11 `_Thread_local` on MSVC
   older than 17.8.
 
+### Changes to other components
+Fancy Viewer also ships [Tesseract](https://github.com/tesseract-ocr/tesseract) (Apache-2.0) for text
+recognition, built into `FVHost.exe`. It is not LGPL/MPL, so it is not in the source archives, but the
+change made to it is published here:
+
+- `tesseract-avx512-os-check.patch` (in Tesseract 5.5.5, commit `4292f6890aa86ef64eba32090358f40f69dd6d28`,
+  file `src/arch/simddetect.cpp`): uses AVX-512 only if the operating system saves the AVX-512 registers
+  (XCR0 bits 5-7). Windows 7 doesn't, and AVX-512 code fails there with an illegal instruction.
+
 ## Rebuilding a library
 The libraries are built with ImageMagick's Windows build system (https://github.com/ImageMagick/Windows):
 
